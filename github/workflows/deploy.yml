@@ -1,0 +1,8 @@
+[env.production.vars]
+NUXT_CF_ACCOUNT_ID = "a6c84663c0b67a92a8f2525bd74a0bf5"
+NUXT_DATASET = "bigbear"
+NUXT_SITE_URL = "https://url.bigbears.me"
+
+[[analytics_engine_datasets]]
+binding = "ANALYTICS"
+dataset = "bigbear"
