@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sink",
+  "name": "bigbear",
   "main": ".output/server/index.mjs",
   "assets": {
     "binding": "ASSETS",
@@ -34,15 +34,15 @@
   "kv_namespaces": [
     {
       "binding": "KV",
-      "preview_id": "ef93d42dc4b34969bab404d2e80f8dd3",
-      "id": "ef93d42dc4b34969bab404d2e80f8dd3" // IMPORTANT: Change this to your KV namespace ID
+      "preview_id": "5fa2b67ab8874b14829d8042426ba4aa",
+      "id": "9bc4c27d0243403ba51263843ed15260"
     }
   ],
   "r2_buckets": [
     {
       "binding": "R2",
-      "preview_bucket_name": "sink",
-      "bucket_name": "sink" // IMPORTANT: Change this to your R2 bucket name, or create one with `wrangler r2 bucket create sink`
+      "preview_bucket_name": "sink-preview-v0211",
+      "bucket_name": "sink"
     }
   ],
   "triggers": {
